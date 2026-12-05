@@ -1,16 +1,13 @@
-## Hi there 👋
+ Hey, I'm a Developer/Builder in Progress! 🚀
 
-<!--
-**adityashivhare2006-netizen/adityashivhare2006-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech Computer Science student passionate about technology and building things through code.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Exploring Software Development & AI/ML
+- 🧠 Practicing DSA and problem-solving
+- 🔨 Learning by building real-world projects
+- 🌍 Exploring Open Source and collaborative development
+- 📈 Always curious, always improving
+- 📫 How to reach me: drop a message remaining links in bio
+- ⚡ Fun fact: 
+      dont know Swimming but good with water
+  
